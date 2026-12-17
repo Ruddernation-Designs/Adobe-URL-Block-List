@@ -24,3 +24,5 @@ jobs:
         run: python lists.py --check-duplicates
       - name: Verify generated files are current
         run: python generate.py --check
+      - name: Smoke test optional category output
+        run: python generate.py --exclude-category advertising --output-dir /tmp/adobe-blocklist-filtered
