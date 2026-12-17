@@ -19,18 +19,6 @@ config domain
     option ip '0.0.0.0'
 
 config domain
-    option name '0ojupfm51u.adobe.io'
-    option ip '0.0.0.0'
-
-config domain
-    option name 'ssrtnxk6uq6x.sf7e3.adobestats.io'
-    option ip '0.0.0.0'
-
-config domain
-    option name 'v62vpzg2av.adobestats.io'
-    option ip '0.0.0.0'
-
-config domain
     option name 'a1815.dscr.akamai.net'
     option ip '0.0.0.0'
 
@@ -3599,17 +3587,9 @@ config domain
     option ip '0.0.0.0'
 
 config domain
-    option name 'r-bam.pswdata.com'
-    option ip '0.0.0.0'
-
-config domain
-    option name 'ss-prod-ue1-ns.aws.adobess.coms-prod-ue1-ns.aws.adobess.com'
+    option name 'adobeid-na1.services.adobe.com'
     option ip '0.0.0.0'
 
 config domain
     option name 'auth.services.adobe.com'
-    option ip '0.0.0.0'
-
-config domain
-    option name 'adobeid-na1.services.adobe.com'
     option ip '0.0.0.0'
