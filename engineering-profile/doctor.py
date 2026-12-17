@@ -31,6 +31,20 @@ CI_PATHS = (
     ".circleci/config.yml", "azure-pipelines.yml",
 )
 
+LANGUAGE_GUIDANCE = {
+    "Python": "Respect the declared Python version floor; use type hints and focused tests, and follow the repository's formatter/linter.",
+    "JavaScript": "Use the repository's package manager and lockfile; validate external input and follow existing lint, test and module conventions.",
+    "TypeScript": "Preserve strict typing where configured; avoid widening types to any and validate runtime data at trust boundaries.",
+    "Go": "Run gofmt; return errors explicitly, propagate context cancellation and keep packages cohesive.",
+    "Rust": "Run cargo fmt and clippy; model fallible operations with Result and preserve ownership and borrowing guarantees.",
+    "Java": "Follow the configured JDK and build tool; prefer explicit error handling, clear interfaces and the project's test conventions.",
+    "C#/.NET": "Follow the target framework; respect nullable-reference settings, use async cancellation where appropriate and keep analyzers enabled.",
+    "Ruby": "Follow the project's Ruby and Bundler versions; use the established test framework and lint conventions.",
+    "PHP": "Follow Composer autoloading and the configured PHP version; validate request data and use the project's static-analysis conventions.",
+    "Swift": "Follow the package's Swift tools version; use structured concurrency and the project's formatting and test conventions.",
+    "Kotlin": "Respect Kotlin null-safety and the configured Gradle toolchain; use structured concurrency and existing coroutine conventions.",
+}
+
 
 def _root_files(root: Path) -> Set[str]:
     try:
@@ -147,6 +161,7 @@ def inspect_project(project: Path) -> Dict[str, object]:
     ]
 
     recommendations: List[str] = []
+    security_recommendations: List[str] = []
     if "Python" in languages:
         recommendations.extend((
             "python -m pytest -q (if pytest is configured)",
@@ -155,8 +170,8 @@ def inspect_project(project: Path) -> Dict[str, object]:
         if any(_exists(root, p) for p in (
             "pyproject.toml", "requirements.txt", "requirements-dev.txt"
         )):
-            recommendations.append(
-                "Consider a dependency vulnerability audit (for example, pip-audit)"
+            security_recommendations.append(
+                "Run a Python dependency audit (for example, pip-audit) using the project's resolved dependencies"
             )
     if "JavaScript" in languages or "TypeScript" in languages:
         if "package.json:scripts.test" in test_configs:
@@ -187,6 +202,15 @@ def inspect_project(project: Path) -> Dict[str, object]:
         recommendations.append(
             "Run the project's configured Composer/PHPUnit test task"
         )
+    if "Go" in languages:
+        security_recommendations.append("Consider govulncheck ./... for Go dependency and code vulnerability analysis")
+    if "Rust" in languages:
+        security_recommendations.append("Consider cargo audit for Rust dependency advisories")
+    if "JavaScript" in languages or "TypeScript" in languages:
+        if "package.json" in files:
+            security_recommendations.append("Review npm audit (or the equivalent for the detected package manager); assess findings before applying upgrades")
+    if "Java" in languages or "Kotlin" in languages:
+        security_recommendations.append("Use the repository's configured dependency vulnerability scanner for Maven or Gradle dependencies")
     if not tests_present and not test_configs:
         recommendations.append(
             "No test directory or common test configuration detected; add a focused test suite"
@@ -249,6 +273,10 @@ def inspect_project(project: Path) -> Dict[str, object]:
         "path": str(root),
         "languages": languages,
         "frameworks": frameworks,
+        "language_guidance": {
+            language: LANGUAGE_GUIDANCE[language]
+            for language in languages if language in LANGUAGE_GUIDANCE
+        },
         "test_signals": {
             "tests_present": tests_present,
             "configurations": test_configs,
@@ -257,6 +285,7 @@ def inspect_project(project: Path) -> Dict[str, object]:
         "ci_configurations": ci,
         "dependency_lockfiles": lockfiles,
         "security_hygiene_findings": findings,
+        "security_recommendations": security_recommendations,
         "recommended_checks": recommendations,
         "limitations": [
             "Read-only metadata and path inspection; no project code or shell commands were executed.",
@@ -280,6 +309,12 @@ def render_report(report: Dict[str, object]) -> str:
         ", ".join(report["ai_instruction_files"]) or "None detected"
     ))
     lines.append("CI: " + (", ".join(report["ci_configurations"]) or "None detected"))
+    lines.append("\nLanguage-specific standards:")
+    guidance = report["language_guidance"]
+    if guidance:
+        lines.extend("- " + language + ": " + detail for language, detail in guidance.items())
+    else:
+        lines.append("- No language markers detected.")
     lines.append("\nSecurity / hygiene review:")
     findings = report["security_hygiene_findings"]
     if findings:
@@ -289,6 +324,12 @@ def render_report(report: Dict[str, object]) -> str:
         )
     else:
         lines.append("- No heuristic findings from the checks performed.")
+    lines.append("\nSecurity checks (not executed):")
+    security_checks = report["security_recommendations"]
+    if security_checks:
+        lines.extend("- " + item for item in security_checks)
+    else:
+        lines.append("- No language-specific dependency audit suggestion from detected markers.")
     lines.append("\nRecommended checks (not executed):")
     recommendations = report["recommended_checks"]
     if recommendations:
