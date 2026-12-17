@@ -32,6 +32,9 @@ class DoctorTests(unittest.TestCase):
             self.assertTrue(any(
                 "pip-audit" in item for item in report["security_recommendations"]
             ))
+            rendered = doctor.render_report(report)
+            self.assertIn("Language-specific standards:", rendered)
+            self.assertIn("Security checks (not executed):", rendered)
 
     def test_detects_js_framework_and_test_script(self):
         with tempfile.TemporaryDirectory() as directory:
