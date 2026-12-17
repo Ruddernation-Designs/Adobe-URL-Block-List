@@ -1,8 +1,14 @@
 {
   "schema_version": 1,
   "migrated_records": 954,
+  "total": 954,
   "domains": 904,
-  "ip_addresses": 50,
+  "ips": 50,
+  "records_per_format": {
+    "hosts": 949,
+    "dnsmasq": 948,
+    "pihole": 249
+  },
   "rejected_legacy_entries": 1,
   "rejected_entries": [
     {
