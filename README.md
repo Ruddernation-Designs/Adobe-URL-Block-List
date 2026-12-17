@@ -118,10 +118,7 @@ py lists.py -rd
 
 ## Adobe Blocklist 2.0: canonical source and generated files
 
-The canonical source of truth is now `data/domains.json`. Each record contains a
-`value`, a `type` (`domain` or `ip`), a `category`, an `enabled` flag and
-migration provenance. Disabled records are retained in the source but omitted
-from generated lists.
+The canonical source of truth is now `data/domains.json`. Each record contains a `value`, a `type` (`domain` or `ip`), a `category`, an `enabled` flag, a `formats` array and migration provenance. The `formats` array preserves the original membership of each record in hosts, dnsmasq and Pi-hole outputs. Disabled records are retained in the source but omitted from generated lists. The legacy `lists.py --add` command now updates this canonical JSON source and regenerates the outputs.
 
 Generate the modern output files with:
 
