@@ -71,3 +71,41 @@ def test_generate_writes_outputs_and_check_detects_stale(tmp_path):
     assert generate.main(args + ["--check"]) == 0
     (output / "hosts").write_text("stale")
     assert generate.main(args + ["--check"]) == 1
+
+
+def test_category_filtering_keeps_protected_services_by_default(tmp_path):
+    source = tmp_path / "domains.json"
+    source.write_text(json.dumps({
+        "schema_version": 1,
+        "records": [
+            {"value": "telemetry.example", "type": "domain", "category": "telemetry", "formats": ["hosts"]},
+            {"value": "license.example", "type": "domain", "category": "licensing", "protected": True, "formats": ["hosts"]},
+            {"value": "ads.example", "type": "domain", "category": "advertising", "formats": ["hosts"]},
+        ],
+    }))
+    records = generate.load_records(source, exclude_categories=["telemetry", "advertising"])
+    assert records["hosts"][0] == ["license.example"]
+
+
+def test_protected_service_exclusion_requires_explicit_override(tmp_path):
+    source = tmp_path / "domains.json"
+    source.write_text(json.dumps({
+        "schema_version": 1,
+        "records": [
+            {"value": "license.example", "type": "domain", "category": "licensing", "protected": True, "formats": ["hosts"]},
+        ],
+    }))
+    safe = generate.load_records(source, exclude_categories=["licensing"])
+    overridden = generate.load_records(source, exclude_categories=["licensing"], allow_protected_exclusions=True)
+    assert safe["hosts"][0] == ["license.example"]
+    assert overridden["hosts"][0] == []
+
+
+def test_unknown_category_is_rejected(tmp_path):
+    source = tmp_path / "domains.json"
+    source.write_text(json.dumps({
+        "schema_version": 1,
+        "records": [{"value": "example.com", "type": "domain", "category": "made-up", "formats": ["hosts"]}],
+    }))
+    with pytest.raises(generate.GenerationError, match="unknown category"):
+        generate.load_records(source)
