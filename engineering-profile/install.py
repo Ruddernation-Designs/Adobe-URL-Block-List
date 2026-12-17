@@ -7,6 +7,7 @@ import argparse
 import shutil
 import sys
 from pathlib import Path
+from typing import Optional
 
 PROFILE_DIR = Path(__file__).resolve().parent
 def _symlink_in_path(target: Path, relative_destination: str) -> Optional[Path]:
