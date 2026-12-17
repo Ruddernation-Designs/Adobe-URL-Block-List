@@ -17,13 +17,10 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install test dependencies
-        run: python -m pip install --upgrade pytest
-      - name: Run manager regression tests
-        run: python -m pytest -q tests/test_lists_manager.py tests/test_generate.py tests/test_generate.py
+        run: python -m pip install --upgrade pytest pytest-cov
+      - name: Run manager and generator regression tests
+        run: python -m pytest -q tests/test_lists_manager.py tests/test_generate.py
       - name: Check blocklist duplicates
         run: python lists.py --check-duplicates
-
-      - name: Verify generated files are current
-        run: python generate.py --check
       - name: Verify generated files are current
         run: python generate.py --check
