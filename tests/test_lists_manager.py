@@ -1,6 +1,7 @@
 """Regression tests for the Adobe blocklist manager."""
 
 from pathlib import Path
+import json
 
 import pytest
 
@@ -15,6 +16,18 @@ def make_files(tmp_path: Path):
         "    option ip '0.0.0.0'\n"
     )
     (tmp_path / "pihole.txt").write_text("existing.adobe.com\n")
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "domains.json").write_text(json.dumps({
+        "schema_version": 1,
+        "records": [{
+            "value": "existing.adobe.com",
+            "type": "domain",
+            "category": "legacy",
+            "enabled": True,
+            "formats": ["hosts", "dnsmasq", "pihole"],
+        }],
+    }))
+    (tmp_path / "data" / "hosts-header.txt").write_text("# hosts\n")
     return tmp_path
 
 
