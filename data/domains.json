@@ -1,0 +1,6684 @@
+{
+  "schema_version": 1,
+  "description": "Canonical Adobe blocklist source. Entries are migrated from the existing legacy output files; review purpose/category before enabling new records.",
+  "records": [
+    {
+      "value": "adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nr-bam.pswdata.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ss-prod-ue1-ns.aws.adobess.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cc-api-data-stage.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x0850n5e.1q9cz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0ojupfm51u.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ssrtnxk6uq6x.sf7e3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "v62vpzg2av.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a1815.dscr.akamai.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ims-na1.adobelogin.com.cdn.cloudflare.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "o1383653.ingest.sentry.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wtl71c0ylo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3d5vic7so2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "o987771.ingest.us.sentry.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vgetwxoqno.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cc-api-data.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cctypekit.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lm-prd-da1.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate-da1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "license.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "helpexamples.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gocart-web-prod-ue1-alb-1461435473.us-east-1.elb.amazonaws.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0mo5a70cqa.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pojvrj7ho5.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i7pq6fgbsl.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ph0f2h2csf.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r3zj0yju1q.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "guzg78logz.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2ftem87osk.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3d3wqt96ht.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "23ynjitwt5.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3ca52znvmj.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r5hacgq5w6.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lre1kgz2u4.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ij0gdyrfka.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8ncdzpmmrg.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7sj9n87sls.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7m31guub0q.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7g2gzgk9g1.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cd536oo20y.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dxyeyf6ecy.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jc95y2v12r.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m59b4msyph.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vajcbj9qgq.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p7uxzbht8h.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vcorzsld2a.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p0bjuoe16a.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fqaq3pq1o9.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "aoorovjtha.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv256ds6c99.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2l4573ukh.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv24v41zibm.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2nn9r0j2r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2yt8sqmh0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv218qmzox6.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv218qmzox6.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2b0yc07ls.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2nn9r0j2r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2yt8sqmh0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv256ds6c99.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2zp87w2eo.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2ys4tjt9x.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2ska86hnt.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv24b15c1z0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv256ds6c99.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2ska86hnt.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2b0yc07ls.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2l4573ukh.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv24v41zibm.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2ska86hnt.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2l4573ukh.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv24v41zibm.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2zp87w2eo.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2ys4tjt9x.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2ys4tjt9x.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2fcqvzl1r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2fcqvzl1r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv24b15c1z0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv24b15c1z0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2bqhsp36w.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2b0yc07ls.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv218qmzox6.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2yt8sqmh0.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2fcqvzl1r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2bqhsp36w.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pv2nn9r0j2r.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cv2zp87w2eo.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iv2bqhsp36w.prod.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yj8yx3y8zo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mpsige2va9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ujqx8lhpz4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "y2r8jzsv4p.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "eq7dbze88m.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "q9hjwppxeq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "skg7pqn0al.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9iay914wzy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yuzuoqo0il.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2o3c6rbyfr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vicsj37lhf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nhc73ypmli.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "oxiz2n3i4v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2qjz50z5lf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i2x2ius9o5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lnwbupw1s7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "n746qg9j4i.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2621x1nzeq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r9r6oomgms.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "99pfl4vazm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zekdqanici.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g9cli80sqp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dyv9axahup.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "17ov1u3gio.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7l4xxjhvkt.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wcxqmuxd4z.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "l558s6jwzy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "85n85uoa1h.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zrao5tdh1t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "eftcpaiu36.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2qj10f8rdg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ffs3xik41x.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g3y09mbaam.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x880ulw3h0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jaircqa037.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ppn4fq68w7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1ei1f4k9yk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6j0onv1tde.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pljm140ld1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "50sxgwgngu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "u31z50xvp9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2dhh9vsp39.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rb0u8l34kr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3odrrlydxt.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3u6k9as4bj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "curbpindd3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4dviy9tb3o.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yb6j6g0r1n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0bj2epfqn1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ura7zj55r9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xesnl0ss94.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xbd20b9wqa.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cr2fouxnpm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zmg3v61bbr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bk7y1gneyk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dx0nvmv4hz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "eyiu19jd5w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "561r5c3bz1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54cu4v5twu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6eidhihhci.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "31q40256l4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bs2yhuojzm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p50zgina3e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yri0bsu0ak.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zu8yy3jkaz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m59cps6x3n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kgj0gsg3cf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uf0onoepoe.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "28t4psttw7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hjs70w1pdi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "klw4np5a1x.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lz2x4rks1u.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pc6sk9bygv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "t9phy8ywkd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dfnm3epsb7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5ky0dijg73.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "124hzdrtoi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "69rxfbohle.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9uffo0j6wj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kwi5n2ruax.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nh8wam2qd9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rm3xrk61n1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rmnia8d0tr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vrz9w7o7yv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5m62o8ud26.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "esx6aswt5e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hwfqhlenbg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "je5ufnklzs.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jmx50quqz0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jsxfc5yij1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vfsjlgw02v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yshuhythub.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zrbzvc9mel.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rj669kv2lc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "agxqobl83f.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zr60t8ia88.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a1y2b7wsna.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "22gda3bxkb.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fgh5v09kcn.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ivbnpthtl2.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0n8wirm0nv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "17vpu0xkm6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1ngcws40i2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1qwiekvkux.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1tw2l9x7xb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1unk1rv07w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1xuyy0mk2p.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "220zxtbjjl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2eiuxr4ky7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "34modi5s5d.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "34u96h6rvn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3aqshzqv3w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3jq65qgxeh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3uyby7kphu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3xuuprv9lg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "41yq116gxd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "44qnmxgtif.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4fmzz4au8r.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4l6gggpz15.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4yw5exucf6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5pawwgngcc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5zcrcdpvlp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6dnh2pnz6e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6mmsqon7y7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6purj8tuwe.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6qkk0k4e9n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6t38sdao5e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6y6ozj4sot.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6zknqfiyev.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "79j7psfqg5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7k1t5im229.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7tu619a87v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "83x20gw5jk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8tegcsplp5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "98c6c096dd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "98yu7gk4m3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9g12qgnfe4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9orhsmzhzs.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9wm8di7ifk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a3cgga0v52.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a9ctb1jmbv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ag0ak456at.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ah5otkl8ie.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "altz51db7t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "anl33sxvkb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bbraowhh29.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bjooauydoa.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bk8pzmo8g4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bpvcty7ry7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c474kdh1ky.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c4dpyxapo7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cde0alxs25.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "d101mw99xq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "d2ke1291mx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "d6zco8is6l.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dru0w44scl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dsj4bsmk6i.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dymfhyu5t7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ebvf40engd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "eqo0sr8daw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "eu927m40hm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ffirm4ruur.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fm8m3wxufy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fw6x2fs3fr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g0rhyhkd7l.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gwbpood8w4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hf6s5jdv95.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hijfpxclgz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hmonvr006v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hnk7phkxtg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hq0mnwz735.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i4x0voa7ns.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i6gl29bvy6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ijl01wuoed.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iw4sp0v9h3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "izke0wrq9n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "j0qztjp9ep.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "j134yk6hv5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "j14y4uzge7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "j5vsm79i8a.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jatil41mhk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jfb7fqf90c.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jir97hss11.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jsspeczo2f.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jwonv590qs.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jye4987hyr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "k9cyzt2wha.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kbdgy1yszf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kjhzwuhcel.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kvi8uopy6f.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kvn19sesfx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ll8xjr580v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "llnh72p5m3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ltjlscpozx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lv5yrjxh6i.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m95pt874uw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mge8tcrsbr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mid2473ggd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mme5z7vvqy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "n0yaid7q47.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "n17cast4au.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "n78vmdxqwc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nhs5jfxg10.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "no95ceu36c.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "o1qtkpin3e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "oee5i55vyo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "oh41yzugiz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ok9sn4bf8f.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "om2h3oklke.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p3lj3o9h1s.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p3m760solq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pdb7v5ul5q.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pf80yxt5md.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "psc20x5pmv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "px8vklwioh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qmyqpp3xs3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qn2ex1zblg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qp5bivnlrp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qqyyhr3eqr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qttaz1hur3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qxc5z5sqkv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r1lqxul5sr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "riiohpqnpf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rlo1n6mv52.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s7odt342lo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sa4visje3j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sbzo5r4687.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sfmzkcuf2f.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tcxqcguhww.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tf3an24xls.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tprqy2lgua.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "trc2fpy0j4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tyradj47rp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ua0pnr1x8v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uo6uihbs9y.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uqshzexj7y.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uroc9kxpcb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uytor2bsee.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "v5nweiv7nf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vp7ih9xoxg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vqiktmz3k1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vqrc5mq1tm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vr1i32txj7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vr25z2lfqx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vvzbv1ba9r.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w8x0780324.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wjoxlf5x2z.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wtooadkup9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wz8kjkd9gc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x5cupsunjc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x8kb03c0jr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x8thl73e7u.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xm8abqacqz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xqh2khegrf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "y53h2xkr61.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "y8f3hhzhsk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yaxne83fvv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "z2cez9qgcl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "z2yohmd1jm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "z3shmocdp4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zfzx6hae4g.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zooyvml70k.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zqr7f445uc.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zz8r2o83on.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6ll72mpyxv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g6elufzgx7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gdtbhgs27n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hciylk3wpv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m8c5gtovwb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "411r4c18df.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "475ao55klh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c0cczlv877.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fsx0pbg4rz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "powfb7xi5v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "h3hqd6gjkd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bvcj3prq1u.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0k6cw37ajl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "15phzfr05l.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2os6jhr955.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3rm6l6bqwd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "42fkk06z8c.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "45gnbb50sn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6482jlr7qo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7lj6w2xxew.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8eptecerpq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9k4qeathc0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9yod0aafmi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dr1wq4uepg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i48z07b7gr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "me7z7bchov.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mvnfbgfx93.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nj9rqrql3b.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ns6ckzkjzg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ouovuyeiee.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tld9di3jxu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xa8g202i4u.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "z83qksw5cq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9mblf9n5zf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "be5d7iw6y1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cxqenfk6in.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cim9wvs3is.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ar1hqm61sk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iqhvrdhql4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cducupwlaq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sap3m7umfu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ay8wypezvi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1j3muid89l.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8167gz60t1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2bns2f5eza.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2c3bqjchr6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "49vfady5kf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7v0i13wiuf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ak1ow4e0u3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "f8m1p3tltt.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "l6uu15bwug.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rtfuwp21b3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s8liwh6vbn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ok02isdwcx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c72tusw5wi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dqaytc21nb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gm2ai4nsfq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hs6dwhuiwh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kst1t43sji.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x12wor9jo6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xgj8lmrcy6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6unmig6t9w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "36ai1uk1z7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8nft9ke95j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9sg9gr4zf4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tagtjqcvqg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ztxgqqizv7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7mw85h5tv4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5amul9liob.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cfh5v77fsy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dobw5hakm0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "08n59yhbxn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0p73385wa6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0vrs1f5fso.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5et944c3kg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "610o7ktxw7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "b8qwvscik0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cvl65mxwmh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dtt06hnkyj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fg7bb8gi6d.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iy304996hm.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lp4og15wl5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nxq02alk63.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ofgajs60g1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "om52ny8l9s.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s14z1kt85g.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tyqs8bsps8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vvpexgmc5t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w3ffpxhbn6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w58drkayqf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w8mvrujj91.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wjpmg2uott.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xljz63k33x.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7micpuqiwp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2lb39igrph.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3zgi4mscuk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "elf5yl77ju.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ktb8rx6uhe.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "heufuideue.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xq68npgl4w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vnm70hlbn4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p4hiwy76wl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "q7i4awui0j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "soirhk7bm2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0789i4f3cq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "827x3zvk4q.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8ljcntz31v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "95yojg6epq.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9wcrtdzcti.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a3dxeq2iq9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hrfn4gru1j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kx8yghodgl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "olh5t1ccns.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "svcgy434g6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uwr2upexhs.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wk0sculz2x.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xbhspynj8t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xod1t4qsyk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iu7mq0jcce.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tdatxzi3t4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rptowanjjh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3cnu7l5q8s.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ow1o9yr32j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bc27a8e3zw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ok6tbgxfta.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9nqvoa544j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "arzggvbs37.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "d8hof9a6gg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qh0htdwe2n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fu9wr8tk0u.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0ss1vovh4a.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "15ousmguga.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3oidzvonpa.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5pjcqccrcu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "75ffpy5iio.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7fj42ny0sd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "drwizwikc0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fl34tml8is.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kd4c3z4xbz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ksw6oyvdk6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "l91nnnkmbi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ln3pv36xx8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m5cgk2pkdn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nj66fd4dzr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nl00xmmmn5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wn9kta1iw4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x3sszs7ihy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nrenlhdc1t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6nbt0kofc7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kmqhqhs02w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wdyav7y3rf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3ysvacl1hb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bqbvmlmtmo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zn0o46rt48.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8mtavkaq40.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52h0nva0wa.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4t5jyh9fkk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hen2jsru7c.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6tpqsy07cp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0andkf1e8e.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2kc4lqhpto.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "43q1uykg1z.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7zak80l8ic.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9dal0pbsx3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9rcgbke6qx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cwejcdduvp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dq1gubixz7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fc2k38te2m.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i1j2plx3mv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lnosso28q5.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "npt74s16x9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "o6pk3ypjcf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "pcmdl6zcfd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "q0z6ycmvhl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "quptxdg94y.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s4y2s7r9ah.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yajkeabyrj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r9qg11e83v.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "13hceguz11.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4xosvsrdto.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "72p3yx09zx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7gu7j31tn3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hob0cz1xnx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6woibl6fiu.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jh34ro8dm2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sz2edaz2s9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4s6bg7xces.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3d5rp7oyng.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5dec9025sr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5muggmgxyb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "94enlu8vov.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9pa13v8uko.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "csb8usj9o4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dxegvh5wpp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "itiabkzm7h.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jsusbknzle.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tzbl46vv9o.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "v5zm23ixg2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w9m8uwm145.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zf37mp80xx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gyt27lbjb3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3m3e8ccqyo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2sug8qxjag.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "36ivntopuj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1eqkbrjz78.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "szvbv5h62r.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zf1aegmmle.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "50lifxkein.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dfwv44wffr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qwzzhqpliv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0wcraxg290.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gpd3r2mkgs.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "116n6tkxyr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3nkkaf8h85.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "55oguiniw8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "e1tyeiimw3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g7zh7zqzqx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gglnjgxaia.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "h33a7kps0t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jewn0nrrp8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r7sawld5l6.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vodh16neme.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wntfgdo4ki.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x9u2jsesk0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xsn76p7ntx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xz9xjlyw58.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "as73qhl83n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "b0giyj3mc1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "f9554salkg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "i487nlno13.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "qx2t3lrpmg.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r0exxqftud.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "spbuswk2di.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "swxs9c0fpt.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "v7esmx1n0s.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "zglaizubbj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "22wqqv6b23.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5jdb1nfklf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6glym36rbb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "6h8391pvf8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c675s4pigj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c8pyxo4r20.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "co9sg87h3h.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "f8wflegco1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g6ld7orx5r.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "r00r33ldza.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "scmnpedxm0.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "slx5l73jwh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "w8yfgti2yd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yljkdk5tky.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "0oydr1f856.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3ea8nnv3fo.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4j225l63ny.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4pbmn87uov.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "8z20kcq3af.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "bp5qqybokw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dri0xipdj1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "e8yny99m61.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "etqjl6s9m9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "iyuzq3njtk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "k2zeiskfro.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kk6mqz4ho1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ltby3lmge7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "m07jtnnega.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "o9617jdaiw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ry9atn2zzw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "t8nxhdgbcb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yhxcdjy2st.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1yzch4f7fj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2dym9ld8t4.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7857z7jy1n.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "917wzppd6w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "acakpm3wmd.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ah0uf3uzwe.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "anllgxlrgl.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ar3zpq1idw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "as15ffplma.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "b343x3kjgp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "b4ur7jk78w.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "c7udtzsk2j.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dt549nqpx7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "f7ul6vs4ha.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hbejpf1qou.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s6195z8x2q.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "smtcbgh2n7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "v5f89yjtcw.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "x66v4qn2t7.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yvbzqwn2gz.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1ompyaokc3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "2ent6j0ret.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "7860w7avqe.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "kqs7x93q8r.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "now8wpo1bv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "oeab9s6dtf.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p4apxcgh7b.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rs2deio0ks.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wfyeckyxxx.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xngv0345gb.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5nae7ued1i.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "74jqw6xdam.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9xxyu4ncc9.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ckh0swnp4c.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dr02lso5fh.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "et3x020m0i.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "g58jqxdh3y.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "j7wq25n7dy.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a69wv3f4j3.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jwi6q78hu2.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "nw3ft2wlrn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "yykww43js1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "12ihfrf869.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "a5dtr1c4er.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ajs31fsy2t.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "mi9rav314a.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "z66m01zo11.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vd8bjo50bv.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tqcbs617dw.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "fcbx058i0c.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "chlydkc9bz.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4f1b1vqcfi.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ci5yrifbog.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "vn4waib0dk.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "drdqxhlcop.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1i09xck9hj.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3reg39xtkp.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "quij2u03a1.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "xo9j8bcw4a.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ic.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "b5kbg2ggog.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns-1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns-2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns-3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns-4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns-5.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3dns.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate-sea.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate-sea.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate-sjc0.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate-sjc0.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip3.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "activate.wip4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-2.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-3.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe.activate.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobeereg.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "aepxlg.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "armmf.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cmdls.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "crl.verisign.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.wip.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.wip1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.wip2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.wip3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ereg.wip4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "genuine.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hlrcv.stage.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hl2rcv.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hl2rcv.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ims-na1-prprod.adobelogin.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lm.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lmlicenses.wip4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "na1r.services.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "na2m-pr.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "na2m-stg2.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "na4r.services.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ocsp.spo1.verisign.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "odin.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ood.opsource.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe.ipp",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe.newoa",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "practivate.adobe.ntp",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "prod-rel-ffc-ccm.oobesaas.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "resources.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s-2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "s-3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "tss-geotrust-crl.thawte.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "uds.licenses.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1hzopx6nz7.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "p13n.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wip1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wip2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wip3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wip4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip100.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip101.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip102.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip103.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip104.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip105.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip106.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip107.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip108.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip109.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip110.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip111.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip112.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip113.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip114.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip115.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip116.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip117.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip118.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip119.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip120.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip121.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip122.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip123.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip124.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip125.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip30.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip31.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip32.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip33.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip34.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip35.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip36.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip37.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip38.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip39.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip40.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip41.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip42.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip43.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip44.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip45.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip46.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip47.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip48.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip49.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip50.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip51.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip52.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip53.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip54.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip55.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip56.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip57.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip58.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip59.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip60.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip60.adobe.de",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip61.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip62.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip63.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip64.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip65.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip66.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip67.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip68.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip69.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip70.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip71.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip72.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip73.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip74.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip75.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip76.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip77.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip78.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip79.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip80.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip81.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip82.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip83.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip84.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip85.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip86.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip87.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip88.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip89.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip90.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip91.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip92.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip93.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip94.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip95.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip96.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip97.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip98.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wwis-dubc1-vip99.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.adobeereg.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "prod.adobegenuine.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "assets.adobedtm.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4vzokhpsbs.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "69tu0xswvq.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "5zgzzv92gn.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "dyzt55url8.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "gw8gfjbs05.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "wip.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "199.232.114.137",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.wip.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.wip1.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.wip2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.wip3.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "www.wip4.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "workflow-ui-prod.licensingstack.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "1b9khekel6.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe-dns-01.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe.demdex.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobe.tt.omtrdc.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "adobedc.demdex.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "auth-cloudfront.prod.ims.adobejanus.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cai-splunk-proxy.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cc-cdn.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cc-cdn.adobe.com.edgekey.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cclibraries-defaults-cdn.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cclibraries-defaults-cdn.adobe.com.edgekey.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cn-assets.adobedtm.com.edgekey.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "crlog-crcn.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "crs.cr.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "edgeproxy-irl1.cloud.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ethos.ethos02-prod-irl1.ethos.adobe.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "geo2.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lcs-cops.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "lcs-robs.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "services.prod.ims.adobejanus.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "ssl-delivery.adobe.com.edgekey.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "sstats.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "stls.adobe.com-cn.edgesuite.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "stls.adobe.com-cn.edgesuite.net.globalredir.akadns.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "use-stls.adobe.com.edgesuite.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "9ngulmtgqi.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "flutt9urxr.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "49xq1olxsn.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "cetufizozr12.mw1i8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "hbc.adobe.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "rekkvg49.mw1i8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "y1sg2131f84.mw1i8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "jgletrkp.mw1i8.adobestats.io",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "23.22.254.206",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.209.122.138",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "18.154.7.93",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "13.35.238.103",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54.144.73.197",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "13.35.238.72",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "13.35.238.108",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.233.129.217",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.14.69",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.18.101",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.18.108",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.22.40",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.8.100",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "192.150.8.118",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "199.7.52.190",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "199.7.54.72",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "209-34-83-73.ood.opsource.net",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "209.34.83.67",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "209.34.83.73",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "18.207.85.246",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52.6.155.20",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52.10.49.85",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "23.22.30.141",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "34.215.42.13",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52.84.156.37",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "65.8.207.109",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.220.11.113",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.221.72.231",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.216.32.253",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.208.248.199",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "3.219.243.226",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "13.227.103.57",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "34.192.151.90",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "34.237.241.83",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "44.240.189.42",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52.20.222.155",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "52.208.86.132",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54.208.86.132",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "63.140.38.120",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "63.140.38.160",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "63.140.38.169",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "63.140.38.219",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "18.228.243.121",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "18.230.164.221",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54.156.135.114",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54.221.228.134",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "54.224.241.105",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "100.24.211.130",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "162.247.242.20",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "hosts"
+    },
+    {
+      "value": "4.144.73.197",
+      "type": "ip",
+      "category": "legacy",
+      "enabled": true,
+      "source": "pihole.txt"
+    },
+    {
+      "value": "r-bam.pswdata.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "pihole.txt"
+    },
+    {
+      "value": "ss-prod-ue1-ns.aws.adobess.coms-prod-ue1-ns.aws.adobess.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "pihole.txt"
+    },
+    {
+      "value": "auth.services.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "pihole.txt"
+    },
+    {
+      "value": "adobeid-na1.services.adobe.com",
+      "type": "domain",
+      "category": "legacy",
+      "enabled": true,
+      "source": "dnsmasq"
+    }
+  ]
+}
