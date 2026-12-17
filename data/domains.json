@@ -114,14 +114,14 @@
     {
       "value": "ims-na1.adobelogin.com.cdn.cloudflare.net",
       "type": "domain",
-      "category": "unclassified",
+      "category": "authentication",
       "enabled": true,
       "formats": [
         "hosts",
         "dnsmasq"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "o1383653.ingest.sentry.io",
@@ -261,14 +261,14 @@
     {
       "value": "license.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "licensing",
       "enabled": true,
       "formats": [
         "hosts",
         "dnsmasq"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "helpexamples.com",
@@ -8298,7 +8298,7 @@
     {
       "value": "activate-sea.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8306,12 +8306,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate-sea.adobe.de",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8319,12 +8319,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate-sjc0.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8332,12 +8332,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate-sjc0.adobe.de",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8345,7 +8345,7 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.adobe.de",
@@ -8363,7 +8363,7 @@
     {
       "value": "activate.wip.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8371,12 +8371,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.wip1.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8384,12 +8384,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.wip2.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8397,12 +8397,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.wip3.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8410,12 +8410,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.wip3.adobe.de",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8423,12 +8423,12 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "activate.wip4.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8436,7 +8436,7 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "adobe-dns-1.adobe.com",
@@ -8545,7 +8545,7 @@
     {
       "value": "adobe.activate.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "activation",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8553,7 +8553,7 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "adobeereg.com",
@@ -8792,7 +8792,7 @@
     {
       "value": "lmlicenses.wip4.adobe.com",
       "type": "domain",
-      "category": "unclassified",
+      "category": "licensing",
       "enabled": true,
       "formats": [
         "hosts",
@@ -8800,7 +8800,7 @@
         "pihole"
       ],
       "source": "legacy migration",
-      "protected": false
+      "protected": true
     },
     {
       "value": "na1r.services.adobe.com",
