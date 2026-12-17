@@ -26,3 +26,5 @@ jobs:
         run: python generate.py --check
       - name: Smoke test optional category output
         run: python generate.py --exclude-category advertising --output-dir /tmp/adobe-blocklist-filtered
+      - name: Verify canonical duplicate cleanup dry-run
+        run: python lists.py --remove-duplicates --dry-run
