@@ -7,19 +7,20 @@ import pytest
 import generate
 
 
-def test_load_records_separates_domains_and_ips(tmp_path):
+def test_load_records_respects_output_membership(tmp_path):
     source = tmp_path / "domains.json"
     source.write_text(json.dumps({
         "schema_version": 1,
         "records": [
-            {"value": "Example.COM", "type": "domain", "enabled": True},
-            {"value": "2001:db8::1", "type": "ip", "enabled": True},
-            {"value": "disabled.example", "type": "domain", "enabled": False},
+            {"value": "Example.COM", "type": "domain", "formats": ["hosts", "dnsmasq"]},
+            {"value": "2001:db8::1", "type": "ip", "formats": ["pihole"]},
+            {"value": "disabled.example", "type": "domain", "formats": ["hosts"], "enabled": False},
         ],
     }))
-    domains, addresses = generate.load_records(source)
-    assert domains == ["example.com"]
-    assert addresses == ["2001:db8::1"]
+    records = generate.load_records(source)
+    assert records["hosts"] == (["example.com"], [])
+    assert records["dnsmasq"] == (["example.com"], [])
+    assert records["pihole"] == ([], ["2001:db8::1"])
 
 
 def test_duplicate_enabled_records_are_rejected(tmp_path):
@@ -27,8 +28,8 @@ def test_duplicate_enabled_records_are_rejected(tmp_path):
     source.write_text(json.dumps({
         "schema_version": 1,
         "records": [
-            {"value": "example.com", "type": "domain", "enabled": True},
-            {"value": "EXAMPLE.com", "type": "domain", "enabled": True},
+            {"value": "example.com", "type": "domain", "formats": ["hosts"]},
+            {"value": "EXAMPLE.com", "type": "domain", "formats": ["pihole"]},
         ],
     }))
     with pytest.raises(generate.GenerationError, match="Duplicate"):
@@ -39,14 +40,19 @@ def test_type_mismatch_is_rejected(tmp_path):
     source = tmp_path / "domains.json"
     source.write_text(json.dumps({
         "schema_version": 1,
-        "records": [{"value": "example.com", "type": "ip", "enabled": True}],
+        "records": [{"value": "example.com", "type": "ip", "formats": ["hosts"]}],
     }))
-    with pytest.raises(generate.GenerationError, match="expected"):
+    with pytest.raises(generate.GenerationError, match="incorrect type"):
         generate.load_records(source)
 
 
 def test_render_outputs_produces_all_three_formats():
-    outputs = generate.render_outputs(["example.com"], ["192.0.2.1"], "# hosts header")
+    records = {
+        "hosts": (["example.com"], []),
+        "dnsmasq": (["example.com"], []),
+        "pihole": (["example.com"], ["192.0.2.1"]),
+    }
+    outputs = generate.render_outputs(records, "# hosts header")
     assert "0.0.0.0 example.com" in outputs["hosts"]
     assert "option name 'example.com'" in outputs["dnsmasq"]
     assert "192.0.2.1" in outputs["pihole.txt"]
@@ -57,10 +63,11 @@ def test_generate_writes_outputs_and_check_detects_stale(tmp_path):
     source = tmp_path / "domains.json"
     source.write_text(json.dumps({
         "schema_version": 1,
-        "records": [{"value": "example.com", "type": "domain", "enabled": True}],
+        "records": [{"value": "example.com", "type": "domain", "formats": ["hosts"]}],
     }))
     output = tmp_path / "generated"
-    assert generate.main(["--source", str(source), "--header", str(tmp_path / "missing"), "--output-dir", str(output)]) == 0
-    assert generate.main(["--source", str(source), "--header", str(tmp_path / "missing"), "--output-dir", str(output), "--check"]) == 0
+    args = ["--source", str(source), "--header", str(tmp_path / "missing"), "--output-dir", str(output)]
+    assert generate.main(args) == 0
+    assert generate.main(args + ["--check"]) == 0
     (output / "hosts").write_text("stale")
-    assert generate.main(["--source", str(source), "--header", str(tmp_path / "missing"), "--output-dir", str(output), "--check"]) == 1
+    assert generate.main(args + ["--check"]) == 1
