@@ -62,3 +62,9 @@
 ## Project-specific instructions
 
 Follow any more specific repository instructions in addition to these standards. Where instructions conflict, prioritize explicit user requirements and the most specific applicable project guidance, while preserving safety and compatibility.
+
+## Project health checks
+
+- If `.engineering-profile/doctor.py` is installed, use it as a read-only aid to identify project tooling and recommend checks: `python .engineering-profile/doctor.py .`.
+- Treat its output as heuristic guidance, not proof of security, test coverage or compatibility. It does not replace inspecting the actual source, tests, CI and project documentation.
+- The checker does not execute recommended commands. Run only relevant commands after reviewing their effects and the project's own instructions.
