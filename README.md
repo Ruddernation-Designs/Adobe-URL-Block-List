@@ -2,7 +2,7 @@
 I now have version 2.0 available in the branch selection,
 This should make every action easier for the user,
 It'll now give you much more control with the ABL.
-It is still a work in progress, so ant issues you come across,
+It is still a work in progress, so any issues you come across,
 then please contact me. Rudder
 
 
