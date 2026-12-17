@@ -115,3 +115,36 @@ Likewise, using flags `-rd` or `--remove-duplicates` will automatically remove a
 ```console
 py lists.py -rd
 ```
+
+## Adobe Blocklist 2.0: canonical source and generated files
+
+The canonical source of truth is now `data/domains.json`. Each record contains a
+`value`, a `type` (`domain` or `ip`), a `category`, an `enabled` flag and
+migration provenance. Disabled records are retained in the source but omitted
+from generated lists.
+
+Generate the modern output files with:
+
+```console
+python generate.py
+```
+
+This writes `generated/hosts`, `generated/dnsmasq` and
+`generated/pihole.txt`. To also refresh the original root-level files used by
+the existing apply/revert scripts, run:
+
+```console
+python generate.py --write-legacy
+```
+
+Check whether committed generated files match the canonical source:
+
+```console
+python generate.py --check
+```
+
+The existing root-level files and installation scripts are retained for
+backwards compatibility. The initial migration imported 904 domains and 50 IP
+addresses. One malformed legacy dnsmasq entry was excluded and recorded in
+`data/migration-report.json`; review that report before deciding whether it
+should be corrected and re-added.
