@@ -35,6 +35,21 @@ class InstallerTests(unittest.TestCase):
             self.assertTrue((root / ".engineering-profile/doctor.py").is_file())
             self.assertTrue((root / ".github/copilot-instructions.md").is_file())
 
+    def test_refuses_symlinked_destination_parent(self):
+        with tempfile.TemporaryDirectory() as directory, tempfile.TemporaryDirectory() as outside:
+            root = Path(directory)
+            try:
+                (root / ".github").symlink_to(Path(outside), target_is_directory=True)
+            except (OSError, NotImplementedError):
+                self.skipTest("directory symlinks are unavailable on this platform")
+            result = subprocess.run(
+                [sys.executable, str(INSTALLER), directory],
+                check=False, capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("Refusing to write through symlink", result.stderr)
+            self.assertEqual(list(Path(outside).iterdir()), [])
+
     def test_force_replaces_existing_instructions(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
