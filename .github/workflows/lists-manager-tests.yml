@@ -19,6 +19,9 @@ jobs:
       - name: Install test dependencies
         run: python -m pip install --upgrade pytest
       - name: Run manager regression tests
-        run: python -m pytest -q tests/test_lists_manager.py
+        run: python -m pytest -q tests/test_lists_manager.py tests/test_generate.py
       - name: Check blocklist duplicates
         run: python lists.py --check-duplicates
+
+      - name: Verify generated files are current
+        run: python generate.py --check
