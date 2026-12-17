@@ -109,3 +109,22 @@ def test_unknown_category_is_rejected(tmp_path):
     }))
     with pytest.raises(generate.GenerationError, match="unknown category"):
         generate.load_records(source)
+
+
+def test_cli_category_filter_creates_filtered_output_without_touching_default(tmp_path):
+    source = tmp_path / "domains.json"
+    source.write_text(json.dumps({
+        "schema_version": 1,
+        "records": [
+            {"value": "telemetry.example", "type": "domain", "category": "telemetry", "formats": ["hosts"]},
+            {"value": "ads.example", "type": "domain", "category": "advertising", "formats": ["hosts"]},
+        ],
+    }))
+    output = tmp_path / "custom"
+    args = [
+        "--source", str(source), "--header", str(tmp_path / "missing"),
+        "--output-dir", str(output), "--exclude-category", "advertising",
+    ]
+    assert generate.main(args) == 0
+    assert "telemetry.example" in (output / "hosts").read_text()
+    assert "ads.example" not in (output / "hosts").read_text()
