@@ -525,7 +525,7 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
 
     if additions:
         payload["records"].extend(additions)
-    updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+        updated_source = json.dumps(payload, indent=2, ensure_ascii=False)
     if dry_run:
         print(f"Dry run: would add {len(additions)} record(s) and regenerate derived files.")
         return 0
