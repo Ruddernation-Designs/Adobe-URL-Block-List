@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Optional
 
 PROFILE_DIR = Path(__file__).resolve().parent
+
+
 def _symlink_in_path(target: Path, relative_destination: str) -> Optional[Path]:
     cursor = target
     for part in Path(relative_destination).parts:
@@ -77,7 +79,7 @@ def main() -> int:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Replace existing instruction files (use with care)",
+        help="Replace existing profile files (use with care)",
     )
     parser.add_argument(
         "--dry-run",
