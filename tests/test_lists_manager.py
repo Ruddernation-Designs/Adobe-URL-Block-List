@@ -105,3 +105,33 @@ def test_stats_runs(tmp_path, capsys):
     make_files(tmp_path)
     assert lists.main(["--directory", str(tmp_path), "--stats"]) == 0
     assert "hosts: 1 record(s)" in capsys.readouterr().out
+
+
+def test_duplicate_removal_deduplicates_canonical_source_and_regenerates(tmp_path):
+    make_files(tmp_path)
+    source = tmp_path / "data" / "domains.json"
+    payload = json.loads(source.read_text())
+    payload["records"].append(dict(payload["records"][0]))
+    source.write_text(json.dumps(payload))
+    (tmp_path / "hosts").write_text("# stale output\\n0.0.0.0 stale.example.com\\n")
+
+    assert lists.main(["--directory", str(tmp_path), "--remove-duplicates"]) == 0
+
+    updated = json.loads(source.read_text())
+    assert len(updated["records"]) == 1
+    assert "0.0.0.0 existing.adobe.com" in (tmp_path / "hosts").read_text()
+    assert "stale.example.com" not in (tmp_path / "hosts").read_text()
+
+
+def test_duplicate_removal_dry_run_preserves_canonical_and_outputs(tmp_path):
+    make_files(tmp_path)
+    source = tmp_path / "data" / "domains.json"
+    payload = json.loads(source.read_text())
+    payload["records"].append(dict(payload["records"][0]))
+    source.write_text(json.dumps(payload))
+    before = {str(p.relative_to(tmp_path)): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
+
+    assert lists.main(["--directory", str(tmp_path), "--remove-duplicates", "--dry-run"]) == 0
+
+    after = {str(p.relative_to(tmp_path)): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
+    assert before == after
