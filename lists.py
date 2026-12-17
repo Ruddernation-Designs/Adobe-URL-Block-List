@@ -28,7 +28,13 @@ DNSMASQ_BLOCK_RE = re.compile(
     r"(?ms)^config\s+domain\s*\n(?P<body>.*?)(?=^config\s+domain\s*$|\Z)"
 )
 DNSMASQ_NAME_RE = re.compile(r"""(?m)^\s*option\s+name\s+['"]([^'"]+)['"]\s*$""")
-DNSMASQ_IP_RE = re.compile(r"""(?m)^\s*option\s+ip\s+['"]?([^'"\s]+)['"]?\s*$""")
+DNSMASQ_IP_RE = re.compile(
+    r"""(?m)^\s*option\s+ip\s+(?:'(?P<single>[^']+)'|"(?P<double>[^"]+)"|(?P<bare>[^\s#]+))\s*$"""
+)
+
+
+def _dnsmasq_ip_value(match: re.Match[str]) -> str:
+    return match.group("single") or match.group("double") or match.group("bare")
 DOMAIN_LABEL_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$")
 
 
@@ -124,7 +130,7 @@ def _dnsmasq_records(path: Path) -> list[tuple[str, str]]:
         if not name_match:
             continue
         ip_match = DNSMASQ_IP_RE.search(match.group("body"))
-        address = ip_match.group(1) if ip_match else "0.0.0.0"
+        address = _dnsmasq_ip_value(ip_match) if ip_match else "0.0.0.0"
         try:
             address = str(ipaddress.ip_address(address))
             name = normalise_record(name_match.group(1))
@@ -257,7 +263,7 @@ def _dnsmasq_records_from_text(content: str) -> list[tuple[str, str]]:
         ip_match = DNSMASQ_IP_RE.search(match.group("body"))
         try:
             name = normalise_record(name_match.group(1))
-            address = str(ipaddress.ip_address(ip_match.group(1))) if ip_match else "0.0.0.0"
+            address = str(ipaddress.ip_address(_dnsmasq_ip_value(ip_match))) if ip_match else "0.0.0.0"
         except ValueError:
             continue
         if record_kind(name) == "domain":
@@ -411,11 +417,13 @@ def _validate_files(paths: dict[str, Path]) -> list[str]:
                 if not name_match:
                     errors.append("dnsmasq: domain block is missing a valid option name")
                     continue
+                if not ip_match:
+                    errors.append(f"dnsmasq: missing or malformed option ip for {name_match.group(1)!r}")
+                    continue
                 try:
                     if record_kind(normalise_record(name_match.group(1))) != "domain":
                         raise ValueError
-                    if ip_match:
-                        ipaddress.ip_address(ip_match.group(1))
+                    ipaddress.ip_address(_dnsmasq_ip_value(ip_match))
                 except ValueError:
                     errors.append(f"dnsmasq: invalid domain or IP in block for {name_match.group(1)!r}")
             if re.search(r"(?m)^\s*option\s+name\b", content) and not DNSMASQ_BLOCK_RE.search(content):
