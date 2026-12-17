@@ -54,6 +54,20 @@ class DoctorTests(unittest.TestCase):
             self.assertEqual(finding["id"], "environment-files-present")
             self.assertNotIn("do-not-read", json.dumps(report))
 
+    def test_flags_private_key_filename_without_reading_contents(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "deploy-key.pem").write_text(
+                "PRIVATE KEY MATERIAL", encoding="utf-8"
+            )
+            report = doctor.inspect_project(root)
+            finding = next(
+                item for item in report["security_hygiene_findings"]
+                if item["id"] == "private-key-files-present"
+            )
+            self.assertIn("deploy-key.pem", finding["message"])
+            self.assertNotIn("PRIVATE KEY MATERIAL", json.dumps(report))
+
     def test_rejects_missing_project_directory(self):
         with tempfile.TemporaryDirectory() as directory:
             missing = Path(directory) / "missing"
