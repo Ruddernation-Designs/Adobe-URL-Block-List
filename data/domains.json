@@ -9642,8 +9642,7 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq"
+        "pihole"
       ],
       "source": "legacy migration"
     },
@@ -10103,8 +10102,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10115,8 +10112,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10127,8 +10122,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10139,8 +10132,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10151,8 +10142,7 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq"
+        "pihole"
       ],
       "source": "legacy migration"
     },
@@ -10162,8 +10152,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10174,8 +10162,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10186,8 +10172,7 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq"
+        "pihole"
       ],
       "source": "legacy migration"
     },
@@ -10197,8 +10182,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10209,8 +10192,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10221,8 +10202,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10233,8 +10212,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10245,8 +10222,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10257,8 +10232,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10269,8 +10242,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10281,8 +10252,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10305,8 +10274,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10317,8 +10284,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10329,8 +10294,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10341,8 +10304,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10353,8 +10314,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10365,8 +10324,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10377,8 +10334,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10389,8 +10344,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10401,8 +10354,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10413,8 +10364,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10425,8 +10374,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10437,8 +10384,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10449,8 +10394,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10461,8 +10404,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10473,8 +10414,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10485,8 +10424,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10497,8 +10434,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10509,8 +10444,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10521,8 +10454,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10533,8 +10464,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10545,8 +10474,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10557,8 +10484,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10569,8 +10494,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10581,8 +10504,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10593,8 +10514,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10605,8 +10524,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10617,8 +10534,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10629,8 +10544,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10641,8 +10554,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10653,8 +10564,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10665,8 +10574,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
@@ -10677,8 +10584,6 @@
       "category": "legacy",
       "enabled": true,
       "formats": [
-        "hosts",
-        "dnsmasq",
         "pihole"
       ],
       "source": "legacy migration"
