@@ -52,6 +52,15 @@ class DoctorTests(unittest.TestCase):
                 report["test_signals"]["configurations"],
             )
 
+    def test_detects_kotlin_and_recommends_gradle_wrapper(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "build.gradle.kts").write_text("plugins {}", encoding="utf-8")
+            (root / "gradlew").write_text("#!/bin/sh\\n", encoding="utf-8")
+            report = doctor.inspect_project(root)
+            self.assertIn("Kotlin", report["languages"])
+            self.assertIn("./gradlew test", report["recommended_checks"])
+
     def test_flags_env_file_without_reading_its_contents(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
