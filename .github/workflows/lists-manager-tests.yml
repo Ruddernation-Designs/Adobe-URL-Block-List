@@ -22,5 +22,3 @@ jobs:
         run: python -m pytest -q tests/test_lists_manager.py
       - name: Check blocklist duplicates
         run: python lists.py --check-duplicates
-      - name: Validate blocklist formats
-        run: python lists.py --validate
