@@ -191,7 +191,16 @@ def inspect_project(project: Path) -> Dict[str, object]:
             "cargo test", "cargo clippy --all-targets --all-features"
         ))
     if "Java" in languages:
-        recommendations.append("Run the repository's Maven or Gradle test task")
+        if _exists(root, "pom.xml"):
+            recommendations.append("./mvnw test" if _exists(root, "mvnw") else "mvn test")
+        elif _exists(root, "gradlew"):
+            recommendations.append("./gradlew test")
+        else:
+            recommendations.append("Run the repository's Gradle test task")
+    if "Kotlin" in languages:
+        recommendations.append("./gradlew test" if _exists(root, "gradlew") else "gradle test")
+    if "Swift" in languages:
+        recommendations.append("swift test")
     if "C#/.NET" in languages:
         recommendations.append("dotnet test")
     if "Ruby" in languages:
