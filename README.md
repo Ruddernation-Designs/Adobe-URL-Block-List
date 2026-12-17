@@ -1,4 +1,11 @@
 # Updates.
+I now have version 2.0 available in the branch selection,
+This should make every action easier for the user,
+It'll now give you much more control with the ABL.
+It is still a work in progress, so ant issues you come across,
+then please contact me. Rudder
+
+
 Thank you to everyone who has contributed and suggested IP's and domains.
 
 # Adobe-URL-Block-List
