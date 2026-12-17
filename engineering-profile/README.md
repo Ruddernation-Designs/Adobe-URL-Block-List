@@ -32,7 +32,7 @@ For machine-readable output:
 python .engineering-profile/doctor.py . --json
 ```
 
-The checker detects common language and framework markers, test configuration, AI-agent instruction files, CI configuration and dependency lockfiles. It suggests relevant test and maintenance commands for detected stacks.
+The checker detects common language and framework markers, gives language-specific engineering guidance, finds test configuration, AI-agent instruction files, CI configuration and dependency lockfiles, and recommends relevant test and dependency-security checks for detected stacks.
 
 ### Safety and limitations
 
