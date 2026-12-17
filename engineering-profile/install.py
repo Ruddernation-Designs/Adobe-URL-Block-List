@@ -16,6 +16,7 @@ MAPPINGS = {
     "templates/copilot-instructions.md": ".github/copilot-instructions.md",
     "templates/software-engineering.mdc": ".cursor/rules/software-engineering.mdc",
     "templates/windsurf-engineering.md": ".windsurf/rules/software-engineering.md",
+    "doctor.py": ".engineering-profile/doctor.py",
 }
 
 
