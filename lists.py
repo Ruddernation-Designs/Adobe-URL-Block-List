@@ -16,7 +16,7 @@ import sys
 import tempfile
 from collections import Counter
 from pathlib import Path
-from typing import Iterable, Sequence
+from typing import Iterable, Optional, Sequence
 
 TRACKED_FILES = [
     ("hosts", True),
@@ -474,11 +474,12 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
             print(f"Invalid record: {item}", file=sys.stderr)
         return 2
 
-    current_domains = {domain for domain, _ in _host_records_from_text(_read_file(paths["hosts"]))}
+    # Reconcile each output independently: a domain already present in hosts
+    # may still be missing from dnsmasq or Pi-hole.
+    new_domains = list(dict.fromkeys(domains))
     current_pihole = set(_pihole_records(paths["pihole.txt"]))
-    new_domains = list(dict.fromkeys(d for d in domains if d not in current_domains))
     new_pihole = list(dict.fromkeys(
-        [d for d in domains if d not in current_pihole] +
+        [d for d in new_domains if d not in current_pihole] +
         [ip for ip in ips if ip not in current_pihole]
     ))
     host_content = _render_hosts(_read_file(paths["hosts"]), new_domains)
@@ -543,7 +544,7 @@ def _run_duplicates(paths: dict[str, Path], remove: bool, dry_run: bool) -> int:
     return 0
 
 
-def main(argv: Sequence[str] | None = None) -> int:
+def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
     if not any((args.add, args.check_duplicates, args.remove_duplicates, args.validate, args.stats)):
