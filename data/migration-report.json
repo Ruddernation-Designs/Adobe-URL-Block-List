@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "migrated_records": 954,
+  "domains": 904,
+  "ip_addresses": 50,
+  "rejected_legacy_entries": 1,
+  "rejected_entries": [
+    {
+      "source": "dnsmasq",
+      "value": "names"
+    }
+  ]
+}
