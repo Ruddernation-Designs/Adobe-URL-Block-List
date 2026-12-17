@@ -5,9 +5,9 @@
   "domains": 904,
   "ips": 50,
   "records_per_format": {
-    "hosts": 949,
-    "dnsmasq": 948,
-    "pihole": 249
+    "hosts": 900,
+    "dnsmasq": 899,
+    "pihole": 252
   },
   "rejected_legacy_entries": 1,
   "rejected_entries": [
