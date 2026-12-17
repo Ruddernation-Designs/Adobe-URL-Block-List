@@ -525,7 +525,7 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
 
     if additions:
         payload["records"].extend(additions)
-        updated_source = json.dumps(payload, indent=2, ensure_ascii=False)
+        updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     if dry_run:
         print(f"Dry run: would add {len(additions)} record(s) and regenerate derived files.")
         return 0
@@ -609,7 +609,7 @@ def _run_duplicates(paths: dict[str, Path], remove: bool, dry_run: bool) -> int:
             return 0
 
         payload["records"] = unique_entries
-        updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\\n"
+        updated_source = json.dumps(payload, indent=2, ensure_ascii=False)
         descriptor, temporary = tempfile.mkstemp(
             prefix=".domains-deduped.", suffix=".json", dir=str(source.parent)
         )
