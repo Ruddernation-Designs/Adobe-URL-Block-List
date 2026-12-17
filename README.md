@@ -167,3 +167,23 @@ included when category filters are used. Only add
 `--allow-protected-exclusions` if you deliberately want to risk disabling
 sign-in, licensing or activation. The `updates` category is reserved for
 future reviewed entries; no records are assigned to it automatically.
+
+
+## Software Engineering Copilot 2.0
+
+This repository also includes a reusable, project-scoped engineering profile for Codex and compatible agents, GitHub Copilot, Cursor, Claude Code, Windsurf and Gemini CLI.
+
+Preview and install the profile in another project:
+
+```console
+python engineering-profile/install.py /path/to/your/project --dry-run
+python engineering-profile/install.py /path/to/your/project
+```
+
+The installer preserves existing instruction files by default. The profile also includes a read-only project health checker. After installation, run:
+
+```console
+python .engineering-profile/doctor.py .
+```
+
+See [the Software Engineering Copilot 2.0 guide](engineering-profile/README.md) for supported instruction files, JSON output, safety notes and tests.
