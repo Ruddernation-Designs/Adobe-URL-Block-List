@@ -28,6 +28,10 @@ class DoctorTests(unittest.TestCase):
             self.assertTrue(any(
                 "pytest" in item for item in report["recommended_checks"]
             ))
+            self.assertIn("Python", report["language_guidance"])
+            self.assertTrue(any(
+                "pip-audit" in item for item in report["security_recommendations"]
+            ))
 
     def test_detects_js_framework_and_test_script(self):
         with tempfile.TemporaryDirectory() as directory:
