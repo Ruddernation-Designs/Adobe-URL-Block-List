@@ -9,6 +9,15 @@ import sys
 from pathlib import Path
 
 PROFILE_DIR = Path(__file__).resolve().parent
+def _symlink_in_path(target: Path, relative_destination: str) -> Optional[Path]:
+    cursor = target
+    for part in Path(relative_destination).parts:
+        cursor = cursor / part
+        if cursor.is_symlink():
+            return cursor
+    return None
+
+
 MAPPINGS = {
     "templates/AGENTS.md": "AGENTS.md",
     "templates/CLAUDE.md": "CLAUDE.md",
@@ -31,6 +40,10 @@ def install(target: Path, *, force: bool, dry_run: bool) -> int:
     for source_name, relative_destination in MAPPINGS.items():
         source = PROFILE_DIR / source_name
         destination = target / relative_destination
+        symlink = _symlink_in_path(target, relative_destination)
+        if symlink is not None:
+            print(f"Refusing to write through symlink: {symlink}", file=sys.stderr)
+            return 2
         if not source.is_file():
             print(f"Missing profile template: {source}", file=sys.stderr)
             return 2
@@ -51,7 +64,7 @@ def install(target: Path, *, force: bool, dry_run: bool) -> int:
     action = "Would install" if dry_run else "Installed"
     print(f"{action} {len(planned)} file(s); kept {len(skipped)} existing file(s).")
     if force and not dry_run and skipped:
-        print("Existing instruction files were replaced because --force was supplied.")
+        print("Existing profile files were replaced because --force was supplied.")
     return 0
 
 
