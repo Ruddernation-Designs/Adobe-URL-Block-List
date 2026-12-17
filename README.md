@@ -1,173 +1,254 @@
-# Updates.
-Thank you to everyone who has contributed and suggested IP's and domains.
+# Adobe URL Block List
 
-# Adobe-URL-Block-List
+A curated blocklist of Adobe-related domains and IP addresses. This repository provides a Windows/macOS/Linux hosts-file installer, plus generated formats for dnsmasq and Pi-hole.
 
-This is a curated list of all the Adobe URL/IP blocklists declared in the `hosts` file.
+> **Beginner tip:** If you only want to use the blocklist, you do not need to edit any files or know how to use Python. Follow the installation instructions for your operating system below.
 
-If you have any extra domains/IPs, you can either fork this repository and follow instructions for [Adding the records](#adding-the-records) in your fork or by [opening an issue](https://github.com/Ruddernation-Designs/Adobe-URL-Block-List/issues/new).
+## What this blocklist does
 
-## Compatibility
+The hosts-file installer redirects listed domains to `0.0.0.0` on your computer. This can stop some Adobe services from connecting. Blocking Adobe services can also affect sign-in, licensing, activation, updates and application features. Review the list before applying it, and do not assume every entry is safe to block.
 
-| Platform | Apply | Revert | System hosts file |
-|----------|-------|--------|-------------------|
-| Windows | `apply.bat` | `revert.bat` | `%windir%\System32\drivers\etc\hosts` |
-| macOS | `apply.sh` | `revert.sh` | `/etc/hosts` |
-| Linux | `apply.sh` | `revert.sh` | `/etc/hosts` |
+Available formats:
 
-The list is also available as a `dnsmasq` configuration and as `pihole.txt` for Pi-hole and router-level blocking, which works regardless of the client operating system.
+- `hosts` — for Windows, macOS and Linux computers.
+- `dnsmasq` — for compatible routers and DNS services.
+- `pihole.txt` — for Pi-hole and other compatible blocklist tools.
 
-## Applying the records in your `hosts` file
+## 1. Get the files
 
-### Windows
+Choose one method:
 
-Run `apply.bat` as Administrator. It will:
+### Option A — Download without Git (easiest)
 
-- Back up your current `hosts` file to `hosts.bak` at the root of this repository (first run only)
-- Append the records, wrapped between `## ADOBE_BLOCKLIST_START ##` and `## ADOBE_BLOCKLIST_END ##` markers
-- Replace the existing block when re-run, so pulling the latest list and re-applying never duplicates records
-- Flush the DNS cache
+1. Open the [Adobe URL Block List repository](https://github.com/Ruddernation-Designs/Adobe-URL-Block-List).
+2. Select the green **Code** button.
+3. Choose **Download ZIP**.
+4. When the download finishes, extract/unzip it.
+5. Open the extracted `Adobe-URL-Block-List` folder. You should see files such as `hosts`, `apply.bat` and `apply.sh`.
 
-To remove the records later, run `revert.bat` as Administrator. Only the block between the markers is removed, everything else in your `hosts` file stays untouched.
+### Option B — Use Git
 
-#### Applying the records manually
+If Git is already installed, open Terminal, PowerShell or Command Prompt and run:
 
-The location of the `hosts` file is located at `C:\Windows\System32\drivers\etc`, or by opening the Run dialog with <kbd>Win</kbd>+ <kbd>R</kbd> and access it with:
+```console
+git clone https://github.com/Ruddernation-Designs/Adobe-URL-Block-List.git
+cd Adobe-URL-Block-List
+```
 
-```txt
+## 2. Install the blocklist
+
+Choose the instructions for your operating system. The installer changes your system hosts file, so administrator/root permission is required.
+
+### Windows 10 and Windows 11
+
+1. Open the folder where you extracted or cloned the repository.
+2. Find `apply.bat`.
+3. Right-click `apply.bat` and choose **Run as administrator**. Approve the Windows permission prompt.
+4. A command window will report whether the list was applied. If Windows says access is denied, close the window and try **Run as administrator** again.
+
+You can also open **PowerShell as Administrator**, change to the repository folder, and run:
+
+```powershell
+.\apply.bat
+```
+
+The Windows hosts file is located at:
+
+```text
 %windir%\System32\drivers\etc\hosts
 ```
 
-> [!NOTE]
-> Be sure you keep a backup of your previous `hosts` file first!
+### macOS
 
-Make sure you run your text editor with admin privileges, otherwise, you won't be able to save changes to the `hosts` file. Copy and paste the full list into the `hosts` file and save it.
+1. Open **Terminal** (Applications → Utilities → Terminal).
+2. Change directory to the folder containing the repository. For example, if it is in Downloads:
 
-You may need to check your settings to show hidden files. Once there, overwrite the hosts file or add the full list to your hosts file.
+```bash
+cd ~/Downloads/Adobe-URL-Block-List
+```
 
-### macOS and Linux
+3. Make the scripts executable (you only need to do this once):
 
-Run the apply script with sudo from the root of this repository:
+```bash
+chmod +x apply.sh revert.sh
+```
 
-```console
+4. Apply the blocklist:
+
+```bash
 sudo ./apply.sh
 ```
 
-The script:
+5. Enter your Mac login password when prompted. The password will not appear as you type; this is normal.
 
-- Backs up your current `/etc/hosts` to `hosts.bak` at the root of this repository (first run only)
-- Appends the records, wrapped between `## ADOBE_BLOCKLIST_START ##` and `## ADOBE_BLOCKLIST_END ##` markers
-- Replaces the existing block when re-run, so pulling the latest list and re-applying never duplicates records
-- Flushes the DNS cache (`dscacheutil`/`mDNSResponder` on macOS, `resolvectl` or `systemd-resolve` on Linux)
+The macOS hosts file is `/etc/hosts`.
 
-To remove the records later:
+### Linux
 
-```console
-sudo ./revert.sh
+1. Open your Terminal.
+2. Change directory to the folder containing the repository. For example:
+
+```bash
+cd ~/Downloads/Adobe-URL-Block-List
 ```
 
-Only the block between the markers is removed. Everything else in your `hosts` file stays untouched.
+3. Make the scripts executable (you only need to do this once):
 
-#### Applying the records manually
-
-The `hosts` file is located at `/etc/hosts`. Append the records from this repository's `hosts` file to it (you will need sudo to save), then flush the DNS cache.
-
-On macOS:
-
-```console
-sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder
+```bash
+chmod +x apply.sh revert.sh
 ```
 
-On Linux with systemd-resolved:
+4. Apply the blocklist:
 
-```console
-sudo resolvectl flush-caches
+```bash
+sudo ./apply.sh
 ```
 
-## Adding the records
+5. Enter your account password when prompted.
 
-You'll need to have a version of Python 3.9 or higher installed to add the records and sync across `hosts`, `dnsmasq`, and `pihole.txt`.
+The Linux hosts file is `/etc/hosts`. The script attempts to flush the DNS cache when a supported cache service is available. If it cannot find one, it tells you; the hosts-file entries will still be in place.
 
-Add a domain name or IP with:
+### What happens during installation?
+
+The installer:
+
+- Makes a backup named `hosts.bak` in the repository folder the first time it runs. Keep this backup safe.
+- Adds the blocklist between `## ADOBE_BLOCKLIST_START ##` and `## ADOBE_BLOCKLIST_END ##` markers in your system hosts file.
+- Replaces the previous marked block when you run it again, rather than adding another copy.
+- Flushes the DNS cache where supported.
+
+**Important:** The automatic backup is created only if `hosts.bak` does not already exist. It is not refreshed on every installation. Keep your own backup if you have made later changes to your hosts file.
+
+## 3. Remove the blocklist (undo installation)
+
+If you want to undo the change, use the matching revert script:
+
+| Operating system | How to remove it |
+|---|---|
+| Windows | Right-click `revert.bat` → **Run as administrator** |
+| macOS | In the repository folder, run `sudo ./revert.sh` |
+| Linux | In the repository folder, run `sudo ./revert.sh` |
+
+The revert scripts remove only the section between this project's marker comments. Other hosts-file entries are left in place.
+
+If you manually copied entries into the hosts file instead of using the installer, the revert script cannot identify those entries. Restore your own backup or remove only the lines you added.
+
+## 4. Update to the latest blocklist
+
+Updating the repository files and applying them to your computer are two separate steps. Do both:
+
+### If you used Git
+
+Open Terminal, PowerShell or Command Prompt, go into the repository folder and run:
 
 ```console
-py lists.py -a 192.168.0.0 domain.example.com
+git pull
 ```
 
-On macOS and Linux, use `python3` instead of `py`:
+### If you downloaded the ZIP
+
+1. Download a fresh ZIP from the repository using **Code → Download ZIP**.
+2. Extract the new ZIP.
+3. Use the new files from the extracted folder. If you have made your own changes, save them separately before replacing your old folder.
+
+### Apply the updated list
+
+After updating the repository files, run the apply script again:
+
+- **Windows:** right-click `apply.bat` → **Run as administrator**.
+- **macOS/Linux:** from the repository folder, run `sudo ./apply.sh`.
+
+The script removes this project's previous marked block and inserts the current `hosts` list, so you do not need to remove the old block first.
+
+## 5. Add a domain or IP address yourself
+
+If you have a domain that you have reviewed and want to add, the easiest method is the list manager. You need **Python 3.9 or newer** for this section. You do not need Python just to install or use the existing list.
+
+First, open a terminal in the repository folder.
+
+**Windows:**
+
+```powershell
+py -3 --version
+py -3 lists.py --add domain-to-block.example
+```
+
+**macOS/Linux:**
+
+```bash
+python3 --version
+python3 lists.py --add domain-to-block.example
+```
+
+Replace `domain-to-block.example` with the real domain you have reviewed. You can add more than one record in the same command:
 
 ```console
-python3 lists.py -a 192.168.0.0 domain.example.com
+python3 lists.py --add first-domain.example second-domain.example
 ```
 
-The script will automatically warn you if a record already exists and skip it.
+The command updates the canonical source file, `data/domains.json`, and regenerates the supported output files, including the root-level files used by the installer. Domain records are added to hosts, dnsmasq and Pi-hole formats. Standalone IP addresses are included in the Pi-hole output because hosts and dnsmasq need a hostname-to-address mapping.
 
-## Checking for duplicates
+If the command reports that a record already exists, it has not added a second copy.
 
-You can also check for duplicates with `-c` or `--check` flags.
+## 6. Edit or disable an existing record manually
 
-```console
-py lists.py -c
-```
+The master list is `data/domains.json`. Do not manually edit `hosts`, `dnsmasq`, `pihole.txt` or files inside `generated/` as your main change: those are generated outputs and can be overwritten the next time the list is built.
 
-Likewise, using flags `-rd` or `--remove-duplicates` will automatically remove any duplicates and retroactively apply to all files.
-
-```console
-py lists.py -rd
-```
-
-## Adobe Blocklist 2.0: canonical source and generated files
-
-The canonical source of truth is now `data/domains.json`. Each record contains a `value`, a `type` (`domain` or `ip`), a `category`, an `enabled` flag, a `formats` array and migration provenance. The `formats` array preserves the original membership of each record in hosts, dnsmasq and Pi-hole outputs. Disabled records are retained in the source but omitted from generated lists. The legacy `lists.py --add` command now updates this canonical JSON source and regenerates the outputs.
-
-Generate the modern output files with:
-
-```console
-python generate.py
-```
-
-This writes `generated/hosts`, `generated/dnsmasq` and
-`generated/pihole.txt`. To also refresh the original root-level files used by
-the existing apply/revert scripts, run:
+1. Make a backup copy of `data/domains.json`.
+2. Open `data/domains.json` in a text editor (for example, VS Code or Notepad++).
+3. Find the record by its `value`.
+4. To temporarily disable a record, change its `enabled` value from `true` to `false`. This keeps the record in the source file but omits it from generated lists.
+5. Save the file, keeping the JSON commas, quotation marks and brackets intact.
+6. Regenerate the outputs and refresh the files used by the installers:
 
 ```console
 python generate.py --write-legacy
 ```
 
-Check whether committed generated files match the canonical source:
+On Windows, use `py -3 generate.py --write-legacy` if that is how Python is installed. On macOS/Linux, use `python3 generate.py --write-legacy`.
 
-```console
-python generate.py --check
+To remove a record permanently, delete its complete object from the `records` array instead of disabling it. Disabling is usually safer because you can re-enable it later.
+
+For a new record, use the `lists.py --add` command above where possible. If you edit the JSON by hand, follow the field guide in [data/README.md](data/README.md).
+
+## 7. Check your changes before applying them
+
+Run these commands from the repository folder:
+
+**Windows:**
+
+```powershell
+py -3 lists.py --validate --check --stats
+py -3 generate.py --check
 ```
 
-The existing root-level files and installation scripts are retained for
-backwards compatibility. The initial migration imported 904 domains and 50 IP
-addresses. One malformed legacy dnsmasq entry was excluded and recorded in
-`data/migration-report.json`; review that report before deciding whether it
-should be corrected and re-added.
+**macOS/Linux:**
 
-
-## Category-based blocklist builds
-
-The canonical records now have conservative categories: telemetry, analytics,
-advertising, licensing, activation, authentication, updates and unclassified.
-Unknown-purpose entries remain unclassified rather than being guessed.
-
-The default build still includes every enabled record and preserves the
-existing root-level installer files. To create an optional category-specific
-build without changing the default files:
-
-```console
-python generate.py --include-category telemetry --output-dir generated/telemetry
-python generate.py --exclude-category advertising --output-dir generated/no-advertising
+```bash
+python3 lists.py --validate --check --stats
+python3 generate.py --check
 ```
 
-Licensing, activation and authentication records are protected and remain
-included when category filters are used. Only add
-`--allow-protected-exclusions` if you deliberately want to risk disabling
-sign-in, licensing or activation. The `updates` category is reserved for
-future reviewed entries; no records are assigned to it automatically.
+- `--validate` checks that records have valid formats.
+- `--check` checks for duplicates.
+- `--stats` displays record counts.
+- `generate.py --check` reports whether generated files match the canonical data. If you have edited `data/domains.json` manually, run `generate.py --write-legacy` first, then run the check again.
 
+To preview duplicate removal without changing anything, run `lists.py --remove-duplicates --dry-run`. Only remove duplicates after reviewing the result.
+
+## A note about categories and protected services
+
+Records can be grouped as telemetry, analytics, advertising, licensing, activation, authentication, updates or unclassified. If you are unsure what a domain does, leave it as `unclassified`; do not guess based only on its name.
+
+Licensing, activation and authentication records are protected during category-filtered builds by default. Blocking these services can stop Adobe applications from signing in, activating or checking a licence. Be especially careful before changing protected records.
+
+## Other formats
+
+- `generated/hosts`, `generated/dnsmasq` and `generated/pihole.txt` are generated copies for distribution.
+- The root-level `hosts`, `dnsmasq` and `pihole.txt` files are maintained for compatibility with the existing apply/revert scripts.
+- `data/domains.json` is the canonical source of truth.
+
+For more detail about editing the canonical data, see [data/README.md](data/README.md).
 
 ## Software Engineering Copilot 2.0
 
@@ -186,4 +267,4 @@ The installer preserves existing instruction files by default. The profile also 
 python .engineering-profile/doctor.py .
 ```
 
-See [the Software Engineering Copilot 2.0 guide](engineering-profile/README.md) for supported instruction files, JSON output, safety notes and tests.
+See [engineering-profile/README.md](engineering-profile/README.md) for supported instruction files, JSON output, safety notes and tests.
