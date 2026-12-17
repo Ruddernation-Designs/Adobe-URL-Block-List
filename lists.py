@@ -361,7 +361,8 @@ def _dedupe_plain(content: str) -> tuple[str, int]:
 def _atomic_write(path: Path, content: str) -> None:
     """Atomically replace a file while preserving its existing permission bits."""
     try:
-        mode = path.stat().st_mode & 0o777
+        mode = path.stat().st_mode & 0o777 if path.exists() else 0o644
+        path.parent.mkdir(parents=True, exist_ok=True)
         fd, temporary = tempfile.mkstemp(prefix=f".{path.name}.", dir=str(path.parent))
         try:
             with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
