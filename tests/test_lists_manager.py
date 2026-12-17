@@ -78,10 +78,10 @@ def test_add_repairs_missing_output_entry(tmp_path):
 
 def test_dry_run_does_not_modify_files(tmp_path):
     make_files(tmp_path)
-    before = {p.name: p.read_bytes() for p in tmp_path.iterdir()}
+    before = {str(p.relative_to(tmp_path)): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
 
     assert lists.main(["--directory", str(tmp_path), "--add", "new.adobe.com", "--dry-run"]) == 0
-    after = {p.name: p.read_bytes() for p in tmp_path.iterdir()}
+    after = {str(p.relative_to(tmp_path)): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
     assert before == after
 
 
