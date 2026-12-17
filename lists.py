@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import ipaddress
+import json
 import os
 import re
 import sys
@@ -17,6 +18,8 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 from typing import Iterable, Optional, Sequence
+
+import generate
 
 TRACKED_FILES = [
     ("hosts", True),
@@ -468,6 +471,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> int:
+    """Add records to canonical JSON, then regenerate every derived format."""
     domains: list[str] = []
     ips: list[str] = []
     invalid: list[str] = []
@@ -482,41 +486,74 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
             print(f"Invalid record: {item}", file=sys.stderr)
         return 2
 
-    # Reconcile each output independently: a domain already present in hosts
-    # may still be missing from dnsmasq or Pi-hole.
-    new_domains = list(dict.fromkeys(domains))
-    current_pihole = set(_pihole_records(paths["pihole.txt"]))
-    new_pihole = list(dict.fromkeys(
-        [d for d in new_domains if d not in current_pihole] +
-        [ip for ip in ips if ip not in current_pihole]
-    ))
-    host_content = _render_hosts(_read_file(paths["hosts"]), new_domains)
-    dns_content = _render_dnsmasq(_read_file(paths["dnsmasq"]), new_domains)
-    pihole_content = _read_file(paths["pihole.txt"])
-    if new_pihole:
-        prefix = pihole_content.rstrip()
-        pihole_content = (prefix + "\n" if prefix else "") + "\n".join(new_pihole) + "\n"
+    root = paths["hosts"].parent
+    source = root / "data" / "domains.json"
+    if not source.is_file():
+        raise BlocklistError(f"Canonical source not found: {source}")
+    try:
+        payload = json.loads(_read_file(source))
+    except json.JSONDecodeError as exc:
+        raise BlocklistError(f"Invalid canonical JSON in {source}: {exc}") from exc
+    entries = payload.get("records")
+    if payload.get("schema_version") != 1 or not isinstance(entries, list):
+        raise BlocklistError("Canonical source has an unsupported schema")
 
-    changes = {
-        paths["hosts"]: host_content,
-        paths["dnsmasq"]: dns_content,
-        paths["pihole.txt"]: pihole_content,
-    }
-    changed = [(path, content) for path, content in changes.items() if _read_file(path) != content]
-    if not changed:
+    existing = set()
+    for entry in entries:
+        try:
+            existing.add((record_kind(normalise_record(entry["value"])), normalise_record(entry["value"])))
+        except (KeyError, TypeError, ValueError):
+            continue
+
+    additions = []
+    for value in list(dict.fromkeys(domains + ips)):
+        kind = record_kind(value)
+        key = (kind, value)
+        if key in existing:
+            continue
+        additions.append({
+            "value": value,
+            "type": kind,
+            "category": "legacy",
+            "enabled": True,
+            "formats": ["pihole"] if kind == "ip" else ["hosts", "dnsmasq", "pihole"],
+            "source": "lists.py --add",
+        })
+        existing.add(key)
+
+    if not additions:
         print("No new records to add.")
         return 0
-    for path, content in changed:
-        old_lines = len(_read_file(path).splitlines())
-        new_lines = len(content.splitlines())
-        action = "Would update" if dry_run else "Updated"
-        print(f"{action} {path.name}: {max(0, new_lines - old_lines)} new line(s)")
-    if not dry_run:
-        for path, content in changed:
-            _atomic_write(path, content)
-        print("Added records successfully.")
-    return 0
+    payload["records"].extend(additions)
+    updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    if dry_run:
+        print(f"Dry run: would add {len(additions)} record(s) to data/domains.json.")
+        return 0
 
+    # Validate and render from a temporary source before changing repository files.
+    descriptor, temporary = tempfile.mkstemp(prefix=".domains.", suffix=".json", dir=str(source.parent))
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8") as handle:
+            handle.write(updated_source)
+        rendered_records = generate.load_records(Path(temporary))
+        header_path = root / "data" / "hosts-header.txt"
+        header = header_path.read_text(encoding="utf-8") if header_path.is_file() else ""
+        outputs = generate.render_outputs(rendered_records, header)
+    finally:
+        try:
+            os.unlink(temporary)
+        except OSError:
+            pass
+
+    _atomic_write(source, updated_source)
+    generated_dir = root / "generated"
+    generated_dir.mkdir(parents=True, exist_ok=True)
+    for name, content in outputs.items():
+        _atomic_write(generated_dir / name, content)
+        _atomic_write(paths[name], content)
+        print(f"Updated {name}")
+    print(f"Added {len(additions)} record(s) to the canonical source.")
+    return 0
 
 def _run_duplicates(paths: dict[str, Path], remove: bool, dry_run: bool) -> int:
     duplicate_total = 0
