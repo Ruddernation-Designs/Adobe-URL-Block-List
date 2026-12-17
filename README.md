@@ -145,3 +145,25 @@ backwards compatibility. The initial migration imported 904 domains and 50 IP
 addresses. One malformed legacy dnsmasq entry was excluded and recorded in
 `data/migration-report.json`; review that report before deciding whether it
 should be corrected and re-added.
+
+
+## Category-based blocklist builds
+
+The canonical records now have conservative categories: telemetry, analytics,
+advertising, licensing, activation, authentication, updates and unclassified.
+Unknown-purpose entries remain unclassified rather than being guessed.
+
+The default build still includes every enabled record and preserves the
+existing root-level installer files. To create an optional category-specific
+build without changing the default files:
+
+```console
+python generate.py --include-category telemetry --output-dir generated/telemetry
+python generate.py --exclude-category advertising --output-dir generated/no-advertising
+```
+
+Licensing, activation and authentication records are protected and remain
+included when category filters are used. Only add
+`--allow-protected-exclusions` if you deliberately want to risk disabling
+sign-in, licensing or activation. The `updates` category is reserved for
+future reviewed entries; no records are assigned to it automatically.
