@@ -1,9 +1,8 @@
-#IP addresses
+# IP addresses
 23.22.254.206
 3.209.122.138
 18.154.7.93
 13.35.238.103
-4.144.73.197
 13.35.238.72
 13.35.238.108
 192.150.14.69
@@ -46,17 +45,19 @@
 54.224.241.105
 100.24.211.130
 162.247.242.20
+4.144.73.197
 
-#domain names
-r-bam.pswdata.com
+# Domain names
 nr-bam.pswdata.com
-ss-prod-ue1-ns.aws.adobess.coms-prod-ue1-ns.aws.adobess.com
-209-34-83-73.ood.opsource.net
 cc-api-data-stage.adobe.io
 x0850n5e.1q9cz.adobestats.io
+a1815.dscr.akamai.net
 3d5vic7so2.adobestats.io
 o987771.ingest.us.sentry.io
-a1815.dscr.akamai.net
+activate.adobe.com
+dxyeyf6ecy.adobe.io
+pv2bqhsp36w.prod.cloud.adobe.io
+ic.adobe.io
 3dns-1.adobe.com
 3dns-2.adobe.com
 3dns-3.adobe.com
@@ -67,7 +68,6 @@ activate-sea.adobe.com
 activate-sea.adobe.de
 activate-sjc0.adobe.com
 activate-sjc0.adobe.de
-activate.adobe.com
 activate.adobe.de
 activate.wip.adobe.com
 activate.wip1.adobe.com
@@ -111,7 +111,6 @@ ocsp.spo1.verisign.com
 odin.adobe.com
 ood.opsource.net
 practivate.adobe
-practivate.adobe.
 practivate.adobe.com
 practivate.adobe.de
 practivate.adobe.ipp
@@ -123,10 +122,8 @@ s-2.adobe.com
 s-3.adobe.com
 tss-geotrust-crl.thawte.com
 uds.licenses.adobe.com
-dxyeyf6ecy.adobe.io
 1hzopx6nz7.adobe.io
 p13n.adobe.io
-ic.adobe.io
 wip1.adobe.com
 wip2.adobe.com
 wip3.adobe.com
@@ -229,7 +226,6 @@ wwis-dubc1-vip97.adobe.com
 wwis-dubc1-vip98.adobe.com
 wwis-dubc1-vip99.adobe.com
 auth-cloudfront.prod.ims.adobejanus.com
-auth.services.adobe.com
 cai-splunk-proxy.adobe.io
 cc-cdn.adobe.com
 cc-cdn.adobe.com.edgekey.net
@@ -243,7 +239,6 @@ ethos.ethos02-prod-irl1.ethos.adobe.net
 geo2.adobe.com
 lcs-cops.adobe.io
 lcs-robs.adobe.io
-pv2bqhsp36w.prod.cloud.adobe.io
 services.prod.ims.adobejanus.com
 ssl-delivery.adobe.com.edgekey.net
 sstats.adobe.com
@@ -251,3 +246,7 @@ stls.adobe.com-cn.edgesuite.net
 stls.adobe.com-cn.edgesuite.net.globalredir.akadns.net
 use-stls.adobe.com.edgesuite.net
 9ngulmtgqi.adobe.io
+209-34-83-73.ood.opsource.net
+auth.services.adobe.com
+r-bam.pswdata.com
+ss-prod-ue1-ns.aws.adobess.coms-prod-ue1-ns.aws.adobess.com
