@@ -22,7 +22,7 @@ def make_files(tmp_path: Path):
         "records": [{
             "value": "existing.adobe.com",
             "type": "domain",
-            "category": "legacy",
+            "category": "unclassified",
             "enabled": True,
             "formats": ["hosts", "dnsmasq", "pihole"],
         }],
