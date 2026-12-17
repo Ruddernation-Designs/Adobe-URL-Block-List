@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_SOURCE = ROOT / "data" / "domains.json"
 DEFAULT_HEADER = ROOT / "data" / "hosts-header.txt"
 FORMATS = ("hosts", "dnsmasq", "pihole")
+CATEGORIES = ("telemetry", "analytics", "advertising", "licensing", "activation", "authentication", "updates", "unclassified")
 
 
 class GenerationError(Exception):
@@ -45,7 +46,7 @@ def _normalise(value: str) -> Tuple[str, str]:
     return value.lower(), "domain"
 
 
-def load_records(source: Path) -> Dict[str, Tuple[List[str], List[str]]]:
+def load_records(source: Path, include_categories=None, exclude_categories=None, allow_protected_exclusions=False) -> Dict[str, Tuple[List[str], List[str]]]:
     """Load, validate and split records by output format."""
     try:
         payload = json.loads(source.read_text(encoding="utf-8"))
@@ -64,6 +65,12 @@ def load_records(source: Path) -> Dict[str, Tuple[List[str], List[str]]]:
             raise GenerationError("Record {} must be an object".format(index))
         if entry.get("enabled", True) is False:
             continue
+        category = entry.get("category", "unclassified")
+        if category not in CATEGORIES:
+            raise GenerationError("Record {} has an unknown category: {}".format(index, category))
+        protected = entry.get("protected", False)
+        if not isinstance(protected, bool):
+            raise GenerationError("Record {} protected flag must be a boolean".format(index))
         try:
             value, kind = _normalise(entry.get("value"))
         except (TypeError, ValueError) as exc:
@@ -81,6 +88,10 @@ def load_records(source: Path) -> Dict[str, Tuple[List[str], List[str]]]:
         if key in seen:
             raise GenerationError("Duplicate enabled record: {}".format(value))
         seen.add(key)
+        if include_categories and category not in include_categories and not (protected and not allow_protected_exclusions):
+            continue
+        if exclude_categories and category in exclude_categories and not (protected and not allow_protected_exclusions):
+            continue
         for name in dict.fromkeys(formats):
             domains, addresses = result[name]
             (domains if kind == "domain" else addresses).append(value)
@@ -136,13 +147,18 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--output-dir", type=Path, default=ROOT / "generated", help="generated output directory")
     parser.add_argument("--write-legacy", action="store_true", help="also refresh root-level compatibility files")
     parser.add_argument("--check", action="store_true", help="check whether generated files are up to date")
+    parser.add_argument("--include-category", action="append", choices=CATEGORIES, help="include only these categories (repeatable); protected services remain included")
+    parser.add_argument("--exclude-category", action="append", choices=CATEGORIES, help="exclude these categories (repeatable); protected services remain included")
+    parser.add_argument("--allow-protected-exclusions", action="store_true", help="allow category filters to exclude protected licensing, activation and authentication services")
     return parser
 
 
 def main(argv: Optional[List[str]] = None) -> int:
     args = build_parser().parse_args(argv)
     try:
-        records = load_records(args.source)
+        if args.include_category and args.exclude_category:
+            raise GenerationError("Use either --include-category or --exclude-category, not both")
+        records = load_records(args.source, args.include_category, args.exclude_category, args.allow_protected_exclusions)
         header = args.header.read_text(encoding="utf-8") if args.header.exists() else ""
         outputs = render_outputs(records, header)
         destinations = [args.output_dir / name for name in ("hosts", "dnsmasq", "pihole.txt")]
