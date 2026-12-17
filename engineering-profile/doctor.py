@@ -217,6 +217,21 @@ def inspect_project(project: Path) -> Dict[str, object]:
                 "file contents were not read."
             ),
         })
+    private_key_files = sorted(
+        p.name for pattern in ("*.pem", "*.key", "id_rsa", "id_ed25519")
+        for p in root.glob(pattern) if p.is_file()
+    )
+    if private_key_files:
+        findings.append({
+            "severity": "review",
+            "id": "private-key-files-present",
+            "message": (
+                "Potential private-key file(s) present: "
+                + ", ".join(private_key_files)
+                + ". Confirm these are test fixtures or excluded from version control; "
+                "file contents were not read."
+            ),
+        })
     if not lockfiles and (
         "Python" in languages or "JavaScript" in languages or "TypeScript" in languages
     ):
