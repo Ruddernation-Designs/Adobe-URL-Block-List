@@ -521,13 +521,11 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
         })
         existing.add(key)
 
-    if not additions:
-        print("No new records to add.")
-        return 0
-    payload["records"].extend(additions)
+    if additions:
+        payload["records"].extend(additions)
     updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     if dry_run:
-        print(f"Dry run: would add {len(additions)} record(s) to data/domains.json.")
+        print(f"Dry run: would add {len(additions)} record(s) and regenerate derived files.")
         return 0
 
     # Validate and render from a temporary source before changing repository files.
@@ -545,14 +543,18 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
         except OSError:
             pass
 
-    _atomic_write(source, updated_source)
+    if additions:
+        _atomic_write(source, updated_source)
+    else:
+        print("No new records; synchronising derived files from canonical data.")
     generated_dir = root / "generated"
     generated_dir.mkdir(parents=True, exist_ok=True)
     for name, content in outputs.items():
         _atomic_write(generated_dir / name, content)
         _atomic_write(paths[name], content)
         print(f"Updated {name}")
-    print(f"Added {len(additions)} record(s) to the canonical source.")
+    if additions:
+        print(f"Added {len(additions)} record(s) to the canonical source.")
     return 0
 
 def _run_duplicates(paths: dict[str, Path], remove: bool, dry_run: bool) -> int:
