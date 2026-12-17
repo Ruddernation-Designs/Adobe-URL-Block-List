@@ -515,7 +515,8 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
         additions.append({
             "value": value,
             "type": kind,
-            "category": "legacy",
+            "category": "unclassified",
+            "protected": False,
             "enabled": True,
             "formats": ["pihole"] if kind == "ip" else ["hosts", "dnsmasq", "pihole"],
             "source": "lists.py --add",
@@ -559,32 +560,98 @@ def _run_add(records: Sequence[str], paths: dict[str, Path], dry_run: bool) -> i
     return 0
 
 def _run_duplicates(paths: dict[str, Path], remove: bool, dry_run: bool) -> int:
-    duplicate_total = 0
-    changes: list[tuple[Path, str, int]] = []
     handlers = {
         "hosts": _dedupe_hosts,
         "dnsmasq": _dedupe_dnsmasq,
         "pihole.txt": _dedupe_plain,
     }
+    duplicate_total = 0
+    output_duplicates = {}
     for name, path in paths.items():
-        original = _read_file(path)
-        cleaned, count = handlers[name](original)
+        _, count = handlers[name](_read_file(path))
+        output_duplicates[name] = count
         duplicate_total += count
         print(f"{name}: {count} duplicate record(s)")
-        if count and remove:
-            changes.append((path, cleaned, count))
+
+    # The canonical JSON is authoritative. When removing duplicates, repair
+    # derived outputs from it rather than editing generated files independently.
+    source = paths["hosts"].parent / "data" / "domains.json"
+    if remove and source.is_file():
+        try:
+            payload = json.loads(_read_file(source))
+        except json.JSONDecodeError as exc:
+            raise BlocklistError(f"Invalid canonical JSON in {source}: {exc}") from exc
+        entries = payload.get("records")
+        if payload.get("schema_version") != 1 or not isinstance(entries, list):
+            raise BlocklistError("Canonical source has an unsupported schema")
+        seen = set()
+        unique_entries = []
+        source_duplicates = 0
+        for entry in entries:
+            if not isinstance(entry, dict):
+                unique_entries.append(entry)
+                continue
+            try:
+                value = normalise_record(entry["value"])
+                key = (record_kind(value), value)
+            except (KeyError, TypeError, ValueError):
+                unique_entries.append(entry)
+                continue
+            if key in seen:
+                source_duplicates += 1
+                continue
+            seen.add(key)
+            unique_entries.append(entry)
+        duplicate_total += source_duplicates
+        print(f"data/domains.json: {source_duplicates} duplicate record(s)")
+        if not duplicate_total:
+            print("No duplicates found.")
+            return 0
+
+        payload["records"] = unique_entries
+        updated_source = json.dumps(payload, indent=2, ensure_ascii=False) + "\\n"
+        descriptor, temporary = tempfile.mkstemp(
+            prefix=".domains-deduped.", suffix=".json", dir=str(source.parent)
+        )
+        try:
+            with os.fdopen(descriptor, "w", encoding="utf-8") as handle:
+                handle.write(updated_source)
+            rendered = generate.load_records(Path(temporary))
+            header_path = source.parent / "hosts-header.txt"
+            header = _read_file(header_path) if header_path.is_file() else ""
+            outputs = generate.render_outputs(rendered, header)
+        finally:
+            try:
+                os.unlink(temporary)
+            except OSError:
+                pass
+
+        if dry_run:
+            print(f"Dry run: would remove {duplicate_total} duplicate record(s) and regenerate all derived files.")
+            return 0
+        if source_duplicates:
+            _atomic_write(source, updated_source)
+        generated_dir = paths["hosts"].parent / "generated"
+        for name, content in outputs.items():
+            _atomic_write(paths[name], content)
+            _atomic_write(generated_dir / name, content)
+        print(f"Removed {duplicate_total} duplicate record(s); regenerated outputs from canonical data.")
+        return 0
+
     if not duplicate_total:
         print("No duplicates found.")
         return 0
     if not remove:
         print(f"Found {duplicate_total} duplicate record(s).")
         return 1
-    for path, content, count in changes:
-        if dry_run:
-            print(f"Would remove {count} duplicate(s) from {path.name}")
-        else:
-            _atomic_write(path, content)
-            print(f"Removed {count} duplicate(s) from {path.name}")
+    for name, count in output_duplicates.items():
+        if count:
+            cleaned, _ = handlers[name](_read_file(paths[name]))
+            if dry_run:
+                print(f"Would remove {count} duplicate(s) from {paths[name].name}")
+            else:
+                _atomic_write(paths[name], cleaned)
+                print(f"Removed {count} duplicate(s) from {paths[name].name}")
     if dry_run:
         print(f"Dry run: {duplicate_total} duplicate(s) would be removed.")
     else:
